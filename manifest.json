@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "Workday Skills Filler",
+  "version": "1.0.0",
+  "description": "Automatically fill in skills on Workday job applications",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.workday.com/*",
+    "*://*.myworkday.com/*",
+    "*://*.myworkdayjobs.com/*"
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.workday.com/*",
+        "*://*.myworkday.com/*",
+        "*://*.myworkdayjobs.com/*"
+      ],
+      "js": [
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

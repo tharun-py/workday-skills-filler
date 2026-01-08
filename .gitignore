@@ -1,0 +1,14 @@
+# Generated files
+generate-icons.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temp files
+*.log
+*.tmp
